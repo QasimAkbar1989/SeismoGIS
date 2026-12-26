@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="610" viewBox="0 0 460 610">
+  <title>SeismoGIS V1 methodological workflow</title>
+  <desc>Study area, optional buffer, dates and magnitude define the selected catalogues and optional ground motion. Parallel adaptive catalogue retrieval and optional product retrieval lead to exact spatial clipping, standardization, source attribution and preservation of original catalogue records. The plugin exports GeoPackage vectors and optional rasters with a source manifest for QGIS mapping, magnitude-based symbology and spatial analysis.</desc>
+  <rect x="1" y="1" width="458" height="608" rx="14" fill="#ffffff" stroke="#d7e3e4"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">
+    <text x="230" y="24" font-size="13" font-weight="bold" fill="#263e48">Methodological workflow</text>
+    <!-- Input -->
+    <rect x="78" y="37" width="304" height="48" rx="7" fill="#287c83"/>
+    <text x="230" y="56" font-size="13" font-weight="bold" fill="#ffffff">User-defined parameters</text>
+    <text x="230" y="73" font-size="11" fill="#e1f4f3">Area / buffer · Dates · Magnitude</text>
+    <!-- Branches -->
+    <g fill="none" stroke="#81969d" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M230 85V97H143V107 M230 97H369V107"/>
+      <path d="M139 103L143 108L147 103 M365 103L369 108L373 103"/>
+    </g>
+    <!-- Catalogue sources -->
+    <rect x="12" y="109" width="263" height="87" rx="7" fill="#edf4fa" stroke="#b3c9da"/>
+    <text x="143.5" y="126" font-size="12" font-weight="bold" fill="#254c70">Earthquake catalogues</text>
+    <g font-size="10.5" fill="#254c70">
+      <rect x="21" y="137" width="58" height="26" rx="4" fill="#dbeaf6" stroke="#a8c3d9"/>
+      <rect x="83" y="137" width="58" height="26" rx="4" fill="#dbeaf6" stroke="#a8c3d9"/>
+      <rect x="145" y="137" width="58" height="26" rx="4" fill="#dbeaf6" stroke="#a8c3d9"/>
+      <rect x="207" y="137" width="58" height="26" rx="4" fill="#dbeaf6" stroke="#a8c3d9"/>
+      <text x="50" y="154">USGS</text><text x="112" y="154">ISC</text>
+      <text x="174" y="154">EMSC</text><text x="236" y="154">GFZ</text>
+      <text x="143.5" y="181">Other selected FDSN services</text>
+    </g>
+    <!-- Optional sources -->
+    <rect x="287" y="109" width="161" height="87" rx="7" fill="#f3f6f7" stroke="#b7c8ce" stroke-dasharray="4 2"/>
+    <text x="367.5" y="126" font-size="11.5" font-weight="bold" fill="#36525e">Optional ground motion</text>
+    <text x="367.5" y="146" font-size="11" fill="#36525e">INGV / ORFEUS ESM</text>
+    <text x="367.5" y="163" font-size="11" fill="#36525e">USGS ShakeMap</text>
+    <text x="367.5" y="181" font-size="10" fill="#607984">Station and grid products</text>
+    <!-- Retrieval -->
+    <g fill="none" stroke="#81969d" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M143 196V213 M369 196V213"/>
+      <path d="M139 209L143 214L147 209 M365 209L369 214L373 209"/>
+    </g>
+    <rect x="12" y="215" width="263" height="44" rx="7" fill="#3977a5"/>
+    <text x="143.5" y="233" font-size="12" font-weight="bold" fill="#ffffff">Parallel API retrieval</text>
+    <text x="143.5" y="249" font-size="10.5" fill="#e7f3ff">Adaptive catalogue queries</text>
+    <rect x="287" y="215" width="161" height="44" rx="7" fill="#607e89"/>
+    <text x="367.5" y="233" font-size="11.5" font-weight="bold" fill="#fff">Optional retrieval</text>
+    <text x="367.5" y="249" font-size="10.5" fill="#f5fbff">Selected products</text>
+    <g fill="none" stroke="#81969d" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M143 259V271H230V281 M369 259V271H230"/>
+      <path d="M226 277L230 282L234 277"/>
+    </g>
+    <!-- Processing -->
+    <rect x="49" y="283" width="362" height="66" rx="8" fill="#e7f1ee" stroke="#84ae9e"/>
+    <text x="230" y="303" font-size="13" font-weight="bold" fill="#275f52">Data processing</text>
+    <text x="230" y="321" font-size="11" fill="#376e61">Standardization · Exact spatial clipping</text>
+    <text x="230" y="337" font-size="11" fill="#376e61">Source identification and references</text>
+    <path d="M230 349V367 M226 363L230 368L234 363" fill="none" stroke="#81969d" stroke-width="1.5"/>
+    <rect x="49" y="369" width="362" height="45" rx="8" fill="#e7f1ee" stroke="#84ae9e"/>
+    <text x="230" y="387" font-size="12" font-weight="bold" fill="#275f52">Original earthquake catalogue</text>
+    <text x="230" y="403" font-size="11" fill="#376e61">Every source report retained</text>
+    <path d="M230 414V431 M226 427L230 432L234 427" fill="none" stroke="#81969d" stroke-width="1.5"/>
+    <!-- Output -->
+    <rect x="49" y="433" width="362" height="52" rx="7" fill="#f6edda" stroke="#d1b378"/>
+    <text x="230" y="452" font-size="13" font-weight="bold" fill="#79571f">GeoPackage and source manifest</text>
+    <text x="230" y="468" font-size="10.5" fill="#79571f">Earthquake layers · UTC time · Optional GeoTIFFs</text>
+    <path d="M230 485V502 M226 498L230 503L234 498" fill="none" stroke="#81969d" stroke-width="1.5"/>
+    <rect x="78" y="504" width="304" height="34" rx="7" fill="#287c83"/>
+    <text x="230" y="525" font-size="13" font-weight="bold" fill="#ffffff">QGIS integration</text>
+    <g fill="none" stroke="#81969d" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M230 538V548H85V557 M230 548V557 M230 548H375V557"/>
+      <path d="M81 553L85 558L89 553 M226 553L230 558L234 553 M371 553L375 558L379 553"/>
+    </g>
+    <g fill="#e7f1ee" stroke="#84ae9e">
+      <rect x="12" y="559" width="146" height="32" rx="5"/>
+      <rect x="167" y="559" width="126" height="32" rx="5"/>
+      <rect x="302" y="559" width="146" height="32" rx="5"/>
+    </g>
+    <g font-size="10.5" font-weight="bold" fill="#275f52">
+      <text x="85" y="579">Earthquake mapping</text>
+      <text x="230" y="579">Magnitude symbols</text>
+      <text x="375" y="579">Spatial analysis</text>
+    </g>
+    <text x="230" y="603" font-size="8.5" fill="#607984">SeismoGIS V1 · Dr. Eng. Ahmad Qasim Akbar</text>
+  </g>
+</svg>

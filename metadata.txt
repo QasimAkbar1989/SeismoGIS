@@ -1,0 +1,24 @@
+[general]
+name=SeismoGIS V1
+description=Automated earthquake data retrieval, integration and spatiotemporal analysis for QGIS
+version=1.0.0
+qgisMinimumVersion=3.28
+author=Dr. Eng. Ahmad Qasim Akbar
+email=
+about=SeismoGIS is a Python-based QGIS plugin developed for automated retrieval, integration, visualization and spatiotemporal analysis of earthquake data from multiple open-access seismic databases.
+    Key features:
+    • Integration of international and regional earthquake catalogues.
+    • Automated discovery of FDSN-compatible data services.
+    • Spatial filtering with an optional search buffer, date range and magnitude.
+    • Original catalogue records preserved without cross-catalogue matching.
+    • Parallel API retrieval and adaptive query optimization.
+    • Magnitude-based visualization using conventional NSF SAGE earthquake size classes (Micro to Great); source: https://ds.iris.edu/ds/support/faq/52/.
+    • Optional strong-motion records and ShakeMap integration.
+    • Source identification, scientific references and data provenance.
+    • Direct GeoPackage generation and integration into QGIS.
+    Methodological workflow: user-defined parameters → selected data sources → API retrieval → data processing, original catalogue records → GeoPackage and source manifest → QGIS visualization and analysis.
+    The full workflow diagram is available in the About & Workflow tab within SeismoGIS.
+category=Vector
+icon=icon.svg
+experimental=True
+deprecated=False
