@@ -4,7 +4,7 @@
 **Developer:** Dr. Eng. Ahmad Qasim Akbar  
 **Platform:** QGIS 3.28 or later | Python
 
-![SeismoGIS icon](SeismoGIS/icon.svg)
+![SeismoGIS icon](icon.svg)
 
 ## Overview
 
@@ -26,7 +26,7 @@ The plugin allows users to define a study area, select a time period and magnitu
 
 ## Methodological workflow
 
-![SeismoGIS methodological workflow](SeismoGIS/workflow.svg)
+![SeismoGIS methodological workflow](workflow.svg)
 
 1. Define the study area, search period and magnitude range.
 2. Select the earthquake catalogue providers.
@@ -133,8 +133,10 @@ SeismoGIS is a research data retrieval and visualization tool, not an earthquake
 
 ## Project structure
 
+The source files and images are located directly in the repository root:
+
 ```text
-SeismoGIS/
+SeismoGIS (repository root)
 ├── __init__.py
 ├── core.py
 ├── plugin.py
@@ -142,11 +144,10 @@ SeismoGIS/
 ├── icon.svg
 ├── workflow.svg
 ├── README.md
-└── tests/
-    └── test_core.py
+└── LICENSE
 ```
 
-See the [technical documentation](SeismoGIS/README.md) for additional processing details. To run the regression tests from the repository root in an environment with the required QGIS Python dependencies:
+The installable plugin ZIP also includes `tests/test_core.py`. To run the regression tests from the directory containing the extracted `SeismoGIS` folder, using an environment with the required QGIS Python dependencies:
 
 ```bash
 python -m unittest discover SeismoGIS/tests
@@ -172,7 +173,7 @@ The software citation is not a substitute for the original catalogue citations o
 
 ## License and data use
 
-The software license is governed by the repository's LICENSE file, if provided. This README does not grant a license independently. The source databases and products remain subject to their respective terms of use; users should check those terms before redistributing data.
+The repository uses the GNU General Public License v3.0; see the repository's LICENSE file for its terms. The source databases and products remain subject to their respective terms of use; users should check those terms before redistributing data.
 
 ## Developer
 
