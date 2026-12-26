@@ -2,7 +2,7 @@
 **By Dr. Eng. Ahmad Qasim Akbar**
 
 A QGIS 3 plugin for catalogued earthquakes and optional strong-motion data. This revision
-includes optimized catalogue retrieval, a simplified attribute table, and no PGA/Vs30 extraction.
+includes optimized catalogue retrieval, a simplified attribute table.
 
 ## About and methodological workflow
 
